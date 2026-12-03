@@ -4,14 +4,14 @@ public:
         int leftSum = 0;
         int rightSum = n * (n + 1) / 2;
 
-        for (int mid = 1; mid <= n; mid++) {
-            leftSum += mid;
+        for (int i = 1; i <= n; i++) {
+            leftSum += i;
 
             if (leftSum == rightSum) {
-                return mid;
+                return i;
             }
 
-            rightSum -= mid;
+            rightSum -= i;
         }
 
         return -1;
